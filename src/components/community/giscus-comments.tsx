@@ -13,9 +13,9 @@ export function GiscusComments({ term }: GiscusCommentsProps) {
   return (
     <Giscus
       repo="MisterAwesome23/1Form"
-      repoId=""
+      repoId="R_kgDORdj15g"
       category="General"
-      categoryId=""
+      categoryId="DIC_kwDORdj15s4C3nLD"
       mapping={term ? "specific" : "pathname"}
       term={term}
       reactionsEnabled="1"
